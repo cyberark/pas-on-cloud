@@ -2,8 +2,11 @@
 
 The AWS Cloud package includes CyberArk PAS products, delivered as AMIs and AWS CloudFormation templates to automate deployment.
 
-
 ## [Unreleased]
+
+### Security
+- #### Azure : 
+    - Removed the `PTA_In_TCP_2` (TCP 7514/6514/11514) and `PTA_In_UDP` (UDP 67/68/11514) inbound rules from the PTA NSG in `pas-full-network.json`. These rules allowed any source (0.0.0.0/0), but only for traffic whose source port was also one of those ports. What the NSG allows from inside the virtual network is unchanged.
 
 ### Changed
 - #### AWS :
