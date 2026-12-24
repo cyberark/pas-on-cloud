@@ -14,8 +14,8 @@ The PAMonCloud Offering includes CyberArk PAM products, delivered as AWS AMIs an
 
 ### Fixed
 - #### AWS :
-    - POC-1579: PTA syslog and PTA Windows Agent ingress rules (TCP 6514, 7514, 11514; UDP 11514) are no longer open to 0.0.0.0/0. They default to the PAS VPC CIDR.
-    - POC-1579: Removed the PTA DHCP ingress rule (UDP 67-68, open to 0.0.0.0/0). VPC DHCP does not need it.
+    - PTA syslog and PTA Windows Agent ingress rules (TCP 6514, 7514, 11514; UDP 11514) are no longer open to 0.0.0.0/0. They default to the PAS VPC CIDR.
+    - Removed the PTA DHCP ingress rule (UDP 67-68, open to 0.0.0.0/0). VPC DHCP does not need it.
 
 ## [PAMonCloud v15.2] (07.07.2026)
 
