@@ -2,7 +2,7 @@
 
 The AWS Cloud package includes CyberArk PAS products, delivered as AMIs and AWS CloudFormation templates to automate deployment.
 
-## [Unreleased]
+## [PAS on Cloud v14.2] Security update (24.12.2026)
 
 ### Security
 - #### Azure : 
