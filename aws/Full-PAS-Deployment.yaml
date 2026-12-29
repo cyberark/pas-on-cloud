@@ -851,7 +851,7 @@ Resources:
       IamInstanceProfile: !Ref ComponentInstanceProfile
     CreationPolicy:
       ResourceSignal:
-        Timeout: PT20M
+        Timeout: PT25M
     DeletionPolicy: Retain
     DependsOn:
       - CPMMachine

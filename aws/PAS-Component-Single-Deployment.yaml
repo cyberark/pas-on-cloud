@@ -373,7 +373,7 @@ Resources:
     Condition: CreatePSMCondition
     CreationPolicy:
       ResourceSignal:
-        Timeout: PT20M
+        Timeout: PT25M
     DeletionPolicy: Retain
   PSMPMachine:
     Type: AWS::EC2::Instance
